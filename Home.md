@@ -38,11 +38,16 @@ install xdebug:
 sudo apt-get install php5-xdebug
 
 edit /etc/php5/conf.d/xdebug.ini:
-`zend_extension/usr/lib/php5/20090626/xdebug.so
-xdebug.remote_enable1
-xdebug.remote_handledbgp`
+`zend_extension/usr/lib/php5/20090626/xdebug.so`
+
+`xdebug.remote_enable1`
+
+`xdebug.remote_handledbgp`
+
 `xdebug.remote_hostlocalhost`
+
 `xdebug.remote_port9000`
+
 `#xdebug.profiler_enable1`
 `xdebug.profiler_enable_trigger 1`
 `xdebug.profiler_output_namexdebug_profile.%R-%u`
