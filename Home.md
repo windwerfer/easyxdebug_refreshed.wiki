@@ -14,9 +14,9 @@ it works perfectly with eclipse (probably netbeans as well)
 Tip: i recently started to set the XDEBUG_PROFILE cookie to something like 'fsdo_secret_password_o8355#oeo034lld' and check for it in my php files to enable error reporting on my live site only when this cookie is set.
 
 version history:
--0.9.4 e10 support + setcookie now in separate file (the recommended way)
--0.7.0 ff 29 compatibility issues solved
--0.6.2.1 cookies time out by default on browser close (accidentially removed)
+* 0.9.4 e10 support + setcookie now in separate file (the recommended way)
+* 0.7.0 ff 29 compatibility issues solved
+* 0.6.2.1 cookies time out by default on browser close (accidentially removed)
 -0.5.1 redone the interior -> code simpler/more readable
 -0.4.1 on tab change / reload the icons now show if the cookies are set or not
 -0.4.0 you can set different cookie values/names/timeouts in the preferences ( addon manager->easy debug (with moveable icon)->preferences )
